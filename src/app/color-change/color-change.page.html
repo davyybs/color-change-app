@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <div class="toolbar">
+      <button routerLink="/home" class="back-btn"><ion-icon name="arrow-back-outline" size="large"></ion-icon></button>
+      <ion-title>Color Change</ion-title>
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" [style.--background]="background">
+  <ion-card class="card">
+    <ion-range #rValue label="R:" color="danger" min="0" max="255"></ion-range>
+    <ion-range #gValue label="G:" color="success" min="0" max="255"></ion-range>
+    <ion-range #bValue label="B:" color="primary" min="0" max="255"></ion-range>
+
+    <div class="btns">
+      <ion-button (click)="changeButtonColor(rValue.value, gValue.value, bValue.value)" [style.--background]="btnColor">1</ion-button>
+      <ion-button (click)="changeBackgroundColor(rValue.value, gValue.value, bValue.value)">2</ion-button>
+    </div>
+  </ion-card>
+</ion-content>
