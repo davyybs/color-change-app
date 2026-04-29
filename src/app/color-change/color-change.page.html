@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <div class="toolbar">
-      <button routerLink="/home" class="back-btn"><ion-icon name="arrow-back-outline" size="large"></ion-icon></button>
+      <ion-back-button></ion-back-button>
       <ion-title>Color Change</ion-title>
     </div>
   </ion-toolbar>
@@ -14,8 +14,8 @@
     <ion-range #bValue label="B:" color="primary" min="0" max="255"></ion-range>
 
     <div class="btns">
-      <ion-button (click)="changeButtonColor(rValue.value, gValue.value, bValue.value)" [style.--background]="btnColor">1</ion-button>
-      <ion-button (click)="changeBackgroundColor(rValue.value, gValue.value, bValue.value)">2</ion-button>
+      <ion-button (click)="changeButtonColor(rValue.value, gValue.value, bValue.value)" [style.--background]="btnColor">Trocar cor do Botão</ion-button>
+      <ion-button (click)="changeBackgroundColor(rValue.value, gValue.value, bValue.value)">Trocar cor de fundo</ion-button>
     </div>
   </ion-card>
 </ion-content>

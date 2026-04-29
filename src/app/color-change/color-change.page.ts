@@ -1,8 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonButton, IonRange, IonCard, IonLabel, IonIcon } from '@ionic/angular/standalone';
-import { RouterLink } from '@angular/router';
+import { IonContent, IonHeader, IonTitle, IonToolbar, IonButton, IonRange, IonCard, IonBackButton } from '@ionic/angular/standalone';
 import { addIcons } from 'ionicons';
 import { arrowBackOutline } from 'ionicons/icons';
 
@@ -11,7 +10,7 @@ import { arrowBackOutline } from 'ionicons/icons';
   templateUrl: './color-change.page.html',
   styleUrls: ['./color-change.page.scss'],
   standalone: true,
-  imports: [IonCard, IonRange, IonButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule, RouterLink, IonIcon]
+  imports: [IonBackButton, IonCard, IonRange, IonButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule]
 })
 export class ColorChangePage implements OnInit {
 
